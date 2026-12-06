@@ -1,25 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Paero's Retro Hub</title>
+    <link rel="preload" as="image" href="images/Background_Image_Web.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <div class="container">
-        <header class="header">
-            <div class="headerLogo">
-                <img src="images/Web_logo.png">             
+        <header class="head">
+            <div class="headLogo">
+                <a href="index.html" >
+                    <img src="images/Web_Logo.png" alt="Paero's Retro Hub">  
+                </a>
+                           
             </div>
-            <nav class="headerNav">
-                <a href="#home">Home</a>
+            <nav class="headNav">
+                <a href="index.html">Home</a>
                 <a href="#browse">Browse Games</a>
                 <a href="#guide">Guides & Tutorials</a>
                 <a href="#patch">Patches</a>
                 <a href="#about">About</a>
-                <a href="#contact">Contact</a>
+                <a href="contact.html">Contact</a>
             </nav>
-            <div class="searchBar">
+            <div class="headSearch">
                 <input type="text" placeholder="⌕ Search games...">
             </div>
         </header>
@@ -34,10 +41,12 @@
                     </h2>
                     <p>Discover and play retro games, homebrew projects,</p>
                     <p>patches, and guides &mdash; all in one place.</p>
-                    <button>Browse Games &RightArrow;</button>
+                    <button class="heroButton">Browse Games &RightArrow;</button>
                 </div>
                 <div class="heroImage">
-                    <img src="images/MainBody-Logo.png">
+                    <a href="#consoles">
+                       <img src="images/Mainbody_Logo.png"> 
+                    </a>
                 </div>
             </div>
         </section>
@@ -93,56 +102,65 @@
                 <p>Play. Share. Keep retro alive.</p>
             </div>
         </section>
-        <section class="consoleContainer">
+        <section class="consoleContainer" id="consoles">
             <div class="console">
                 <div class="consoleTitle">
                     <h2>Browse by Console</h2>
                 </div>
             </div>
-            <div consolePicContainer>
+            <div class="consolePicContainer">
                 <div class="consoleBorder">
                     <div class="consolePic">
-                        <img src="images/GBA_emulator_logo.png">
+                        <img src="images/GBA.png">
                         <div class="consoleText">
-                            <a href="#">Gameboy advance &RightArrow;</a>
+                            <a href="#">Gameboy advance</a>
                             <p>GBA</p>
                         </div>
                     </div>
                     <div class="consolePic">
-                        <img src="images/GBA_emulator_logo.png">
+                        <img src="images/GBC.png">
                         <div class="consoleText">
-                            <a href="#">Gameboy advance &RightArrow;</a>
-                            <p>GBA</p>
+                            <a href="#">GameboyColor</a>
+                            <p>GBC</p>
                         </div>
                     </div>
                     <div class="consolePic">
-                        <img src="images/GBA_emulator_logo.png">
+                        <img src="images/NDS.png">
                         <div class="consoleText">
-                            <a href="#">Gameboy advance &RightArrow;</a>
-                            <p>GBA</p>
+                            <a href="#">Nintendo Switch</a>
+                            <p>NDS</p>
                         </div>
                     </div>
                     <div class="consolePic">
-                        <img src="images/GBA_emulator_logo.png">
+                        <img src="images/SEGA.png">
                         <div class="consoleText">
-                            <a href="#">Gameboy advance &RightArrow;</a>
-                            <p>GBA</p>
+                            <a href="#">Service Games</a>
+                            <p>SEGA</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <footer>
-            <div class="footerContainer">
+        <footer class="footerContainer">
+            <div class="footerBrand">
+                <img src="images/Controller.png" alt="Retro Controller">
                 <h4>PAERO'S RETRO HUB</h4>
-                <div class="miniText">
-                    <p>PLAY. EXPLORE. CREATE. PRESERVE</p>
-                </div>
-                <div class="footerLinks">
-                    <a>YT ICON</a>
-                    <a>DC ICON</a>
-                    <a>FB ICON</a>
-                </div>
+            </div>
+            <div class="miniText">
+                <p>Play. Explore. Create. Preserve.</p>
+            </div>
+            <div class="footerLinks">
+                <a href="https://discord.com/users/1090539921237884990" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                    <img src="images/DCpng.png" alt="Discord">
+                </a>
+
+                <a href="https://www.youtube.com/@Pearo449" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                    <img src="images/YT.png" alt="YouTube">
+                </a>
+
+                <a href="https://www.facebook.com/PaeroOG" target="_blank" rel="noopener noreferrer"    aria-label="Facebook">
+                    <img src="images/FB.png" alt="Facebook">
+                </a>
             </div>
         </footer>
     </div>
