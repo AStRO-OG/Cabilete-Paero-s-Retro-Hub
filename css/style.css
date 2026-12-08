@@ -1,5 +1,6 @@
+
+/*GLOBAL COLORS*/
 :root {
-    /* Colors */
     --primary-outline: #45B6D3;
     --card-outline: #2E4F66;
     --accent-outline: #70E26B;
@@ -10,9 +11,13 @@
     --accent-text: #A7FF6D;
 }
 
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     background: #06131A url("../images/Background_Image_Web.png") left top / cover fixed no-repeat;
@@ -31,7 +36,9 @@ body {
     width: 90%;
 }
 
-/* HEADER */
+
+/* HEADER SHARED BY MULTIPLE HTML FILES */
+
 .head {
     align-items: center;
     background: var(--container-background);
@@ -74,9 +81,17 @@ body {
     transition: background-color 0.3s ease;
 }
 
-.headNav a:hover { background: var(--card-outline); }
-.headNavAbout, .headNavContact { gap: 2rem; }
-.headSearch { margin-left: auto; }
+.headNav a:hover {
+    background: var(--card-outline);
+}
+
+.headNavAbout, .headNavContact {
+    gap: 2rem;
+}
+
+.headSearch {
+    margin-left: auto;
+}
 
 .headSearch input {
     background: var(--container-background);
@@ -93,9 +108,13 @@ body {
     opacity: 0.5;
 }
 
-.headSearch input:focus { outline: none; }
+.headSearch input:focus {
+    outline: none;
+}
 
-/* HOME HERO */
+
+/* HOME PAGE */
+
 .heroContainer {
     background: var(--container-background);
     border: 2px inset var(--primary-outline);
@@ -111,8 +130,14 @@ body {
     margin-left: 20px;
 }
 
-.heroText { flex: 1; min-width: 0; }
-.heroText p:first-of-type { margin-top: 40px; }
+.heroText {
+    flex: 1;
+    min-width: 0;
+}
+
+.heroText p:first-of-type {
+    margin-top: 40px;
+}
 
 .heroText h2 {
     font-size: clamp(28px, 4vw, 45px);
@@ -121,10 +146,21 @@ body {
     transform: skew(-5deg);
 }
 
-.heroText span:first-of-type { color: var(--text-color-white); }
-.heroText span:not(:first-of-type) { color: var(--accent-text); }
-.heroText p:nth-child(3) { margin-top: 5px; }
-.heroText p:last-of-type { margin-bottom: 15px; }
+.heroText span:first-of-type {
+    color: var(--text-color-white);
+}
+
+.heroText span:not(:first-of-type) {
+    color: var(--accent-text);
+}
+
+.heroText p:nth-child(3) {
+    margin-top: 5px;
+}
+
+.heroText p:last-of-type {
+    margin-bottom: 15px;
+}
 
 .heroText button {
     background: var(--primary-button);
@@ -138,7 +174,9 @@ body {
     transition: background-color 0.3s ease;
 }
 
-.heroText button:hover { background: var(--accent-outline); }
+.heroText button:hover {
+    background: var(--accent-outline);
+}
 
 .heroImage {
     flex: 0 1 45%;
@@ -153,7 +191,6 @@ body {
     width: 100%;
 }
 
-/* FEATURED GAMES */
 .featureContainer {
     background: var(--container-background);
     border: 2px solid var(--primary-outline);
@@ -181,7 +218,9 @@ body {
 }
 
 .featureGamesTitle a:hover,
-.gameSlotContainer a:hover { color: var(--text-color-white); }
+.gameSlotContainer a:hover {
+    color: var(--text-color-white);
+}
 
 .quickLinksContainer {
     border: 2px solid var(--primary-outline);
@@ -206,7 +245,9 @@ body {
     transition: color 0.3s ease;
 }
 
-.quickLinksContainer a:hover { color: var(--accent-text); }
+.quickLinksContainer a:hover {
+    color: var(--accent-text);
+}
 
 .gameSlot {
     display: grid;
@@ -238,7 +279,9 @@ body {
     padding: 0.25em 0.4em;
 }
 
-.gameSlotContainer p:nth-of-type(2) { display: inline; }
+.gameSlotContainer p:nth-of-type(2) {
+    display: inline;
+}
 
 .featureMiniText {
     align-self: end;
@@ -246,10 +289,15 @@ body {
     border-radius: 0.5em;
 }
 
-.featureMiniText p { font-size: 0.8rem; text-align: center; }
-.featureMiniText p:first-of-type { color: var(--accent-text); }
+.featureMiniText p {
+    font-size: 0.8rem;
+    text-align: center;
+}
 
-/* CONSOLES */
+.featureMiniText p:first-of-type {
+    color: var(--accent-text);
+}
+
 .consoleContainer {
     background: var(--container-background);
     border: 2px solid var(--primary-outline);
@@ -258,7 +306,9 @@ body {
     padding: 0.5em;
 }
 
-.consoleTitle { margin: 0.5em 0 1em 0.5em; }
+.consoleTitle {
+    margin: 0.5em 0 1em 0.5em;
+}
 
 .consoleBorder {
     display: grid;
@@ -294,7 +344,11 @@ body {
     object-position: center;
 }
 
-.consoleText { flex: 1; min-width: 0; font-size: 0.9rem; }
+.consoleText {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.9rem;
+}
 
 .consoleText a {
     color: var(--text-color-white);
@@ -303,372 +357,29 @@ body {
     transition: color 0.3s ease;
 }
 
-.consoleText a:hover { color: var(--accent-text); }
-.consoleText p { border-radius: 7px; font-size: 0.8rem; margin-bottom: 0; padding: 0.25em 0.5em; display: inline-block;}
-
-/* FOOTER */
-.footerContainer {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    display: flex;
-    justify-content: space-between;
-    gap: 1em;
-    margin: 7px 0 0;
-    padding: 1em 1.5em;
-}
-
-.footerBrand { align-items: center; display: flex; gap: 0.6em; }
-.footerBrand img { display: block; width: 40px; height: 40px; object-fit: contain; }
-.footerBrand img, .footerLinks img { transition: transform 0.3s ease, filter 0.3s ease; }
-.footerBrand img:hover { transform: translateY(-4px); filter: drop-shadow(0 0 5px var(--primary-outline)); }
-.footerBrand h4 { margin: 0; white-space: nowrap; }
-.footerIcon { font-size: 1.8rem; }
-.miniText { text-align: center; }
-.miniText p { font-size: 0.8rem; margin: 0; }
-.footerLinks { align-items: center; display: flex; gap: 1em; }
-.footerLinks a { display: flex; align-items: center; }
-.footerLinks img { width: 32px; height: 32px; object-fit: contain; }
-.footerLinks img:hover { transform: translateY(-4px); filter: drop-shadow(0 0 4px var(--primary-outline)); }
-
-/* PATCHES PAGE */
-.patchHero {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    display: flex;
-    justify-content: space-between;
-    gap: 2rem;
-    margin: 0.5em;
-    padding: 1.5rem 2rem;
-}
-
-.patchHeroText { flex: 1; min-width: 0; }
-.patchHeroText > p:first-child { color: var(--accent-text); font-weight: bold; letter-spacing: 2px; }
-.patchHeroText h1 { font-size: clamp(2rem, 4vw, 3.5rem); margin: 0; }
-.patchHeroText h1 span { color: var(--accent-text); }
-.patchHeroText h4 { color: var(--primary-outline); margin-bottom: 0.5rem; }
-.patchHeroText > p:last-child { line-height: 1.6; }
-
-.patchImage { padding: 0; overflow: hidden;}
-.patchImage img { width: 100%; height: 100%; object-fit: cover; display: block;}
-.patchHeroImage { flex: 0 1 40%; max-width: 420px; margin-right: 1rem; }
-.patchHeroImage img { display: block; width: 100%; height: auto; transition: transform 0.3s ease; }
-.patchHeroImage img:hover { transform: translateY(-5px); filter: drop-shadow(0 0 5px var(--primary-outline)); }
-
-.patchesContainer {
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    margin: 0.5em;
-    padding: 1rem;
-}
-
-.patchesContainer > h2 { border-bottom: 2px solid var(--card-outline); margin: 0 0 1rem; padding-bottom: 0.7rem; }
-
-.patchCard {
-    align-items: center;
-    background: var(--page-background);
-    border: 2px solid var(--card-outline);
-    border-radius: 0.5em;
-    display: flex;
-    gap: 1rem;
-    margin-bottom: 0.7rem;
-    padding: 0.8rem;
-    transition: border-color 0.3s ease;
-}
-
-.patchCard:hover { border-color: var(--primary-outline); }
-
-.patchIcon {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    color: var(--accent-text);
-    display: flex;
-    flex-shrink: 0;
-    justify-content: center;
-    font-size: 1.2rem;
-    font-weight: bold;
-    width: 80px;
-    height: 80px;
-}
-
-.patchInfo { flex: 1; min-width: 0; }
-.patchInfo h3 { margin: 0 0 0.5rem; }
-.patchInfo p { line-height: 1.5; margin: 0.5rem 0; }
-.patchTags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-
-.patchTags span {
-    background: #d7192d;
-    border-radius: 0.3em;
-    color: var(--text-color-white);
-    font-size: 0.75rem;
-    padding: 0.2rem 0.5rem;
-}
-
-.patchAction { align-items: center; display: flex; flex-direction: column; gap: 0.5rem; }
-
-.patchAction a {
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    color: var(--text-color-white);
-    font-weight: bold;
-    padding: 0.6rem 1rem;
-    text-decoration: none;
-    transition: background-color 0.3s ease;
-}
-
-.patchAction a:hover { background: var(--accent-outline); border-color: var(--accent-outline); color: var(--page-background); }
-.patchAction small { color: var(--text-color-white); }
-
-/* ABOUT PAGE */
-.aboutHeroContent { min-height: 330px; margin: 0; padding: 2rem 2.5rem; gap: 2rem; }
-.aboutHeroText { order: 1; max-width: 550px; padding: 1rem; }
-.aboutHeroText p:first-of-type { color: var(--accent-text); font-size: 0.9rem; font-weight: bold; letter-spacing: 2px; margin: 0 0 1rem; }
-.aboutHeroText h2 { font-size: clamp(2.8rem, 5vw, 4.5rem); letter-spacing: -2px; line-height: 1; margin: 0; }
-.aboutHeroText h4 { color: var(--primary-outline); font-size: clamp(0.9rem, 2vw, 1.2rem); letter-spacing: 1px; margin: 1rem 0 0.7rem; }
-.aboutHeroText p:last-of-type { color: var(--text-color-white); font-size: 1rem; line-height: 1.7; margin: 0; max-width: 520px; }
-.aboutHeroImage {
-    display: block;
-    flex: 0 1 35%;
-    max-width: 350px;
-    margin: 0 1rem;
-}
-
-.aboutHeroImage img {
-    display: block;
-    width: 100%;
-    height: auto;
-    transition: transform 0.3s ease;
-}
-
-
-/* CONTACT PAGE */
-.contactText { flex: 1; min-width: 0; }
-
-.contactText p:first-child {
-    border-bottom: 2px solid var(--card-outline);
-    color: var(--text-color-white);
-    font-weight: 600;
-    font-size: 1.2rem;
-    max-width: 450px;
-    padding-bottom: 0.5rem;
-    position: relative;
-}
-
-.contactText p:first-child::after {
-    background: var(--primary-outline);
-    content: "";
-    height: 2px;
-    left: 0;
-    bottom: -2px;
-    position: absolute;
-    width: 30%;
-}
-
-.contactText h1 { font-size: clamp(2rem, 4vw, 3.5rem); letter-spacing: -2px; margin: 0.5rem 0; }
-.contactText h1 span { color: var(--accent-text); }
-.contactText p:nth-of-type(2), .contactText p:nth-of-type(3) { font-size: clamp(0.9rem, 1.5vw, 1.1rem); line-height: 1.6; margin: 0.3rem 0; }
-.contactLinks { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem; }
-
-.contactLinks a, .email a {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--card-outline);
-    border-radius: 0.6em;
-    color: var(--text-color-white);
-    text-decoration: none;
-    transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
-}
-
-.contactLinks a { display: flex; gap: 0.6rem; padding: 0.6rem 1rem; margin-bottom: 10px; }
-.contactLinks img { width: 28px; height: 28px; object-fit: contain; transition: transform 0.3s ease; }
-.contactLinks a:hover, .email a:hover { background: var(--card-outline); border-color: var(--primary-outline); transform: translateY(-4px); }
-.contactLinks a:hover img { transform: scale(1.15); }
-.contactImage { flex: 0 1 45%; max-width: 500px; min-width: 0; }
-.contactImage img { display: block; height: auto; width: 100%; }
-.email { margin: 0.5rem 0; max-width: 100%; }
-.email a { display: inline-flex; gap: 0.8rem; max-width: 100%; padding: 0.7rem 1rem; }
-.emailIcon { color: var(--accent-text); font-size: 1.8rem; }
-.emailText { display: flex; flex-direction: column; font-size: 0.9rem; overflow-wrap: anywhere; }
-.emailText small { color: var(--accent-text); font-size: 0.7rem; font-weight: bold; margin-bottom: 0.2rem; }
-
-
-/* GUIDES HERO */
-
-.guideHero {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-
-    display: flex;
-    justify-content: space-between;
-    gap: 2rem;
-
-    margin: 0.5em;
-    padding: 2rem;
-}
-
-.guideHeroText {
-    flex: 1;
-    min-width: 0;
-}
-
-.guideHeroText p:first-child {
-    color: var(--accent-text);
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.guideHeroText h1 {
-    font-size: clamp(2rem, 4vw, 3.5rem);
-    margin: 0;
-}
-
-.guideHeroText h1 span {
+.consoleText a:hover {
     color: var(--accent-text);
 }
 
-.guideHeroText h4 {
-    color: var(--primary-outline);
-    margin-bottom: 0.5rem;
-}
-
-.guideHeroText p:last-child {
-    line-height: 1.6;
-}
-
-
-/* GUIDE CONTENT */
-
-.guideContainer {
-    display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
-    gap: 1rem;
-
-    margin: 0.5em;
-}
-
-/* GUIDE LIST */
-
-.guideList,
-.guideCategories {
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-    padding: 1rem;
-}
-
-.guideList h2,
-.guideCategories h2 {
-    border-bottom: 2px solid var(--card-outline);
-    margin: 0 0 1rem;
-    padding-bottom: 0.7rem;
-}
-
-.guideCard {
-    align-items: center;
-    background: var(--page-background);
-    border: 2px solid var(--card-outline);
-    border-radius: 0.5em;
-
-    display: flex;
-    gap: 1rem;
-
-    margin-bottom: 0.7rem;
-    padding: 0.7rem;
-
-    transition: border-color 0.3s ease;
-}
-
-.guideCard:hover {
-    border-color: var(--primary-outline);
-}
-
-.guideIcon {
-    align-items: center;
-    background: var(--container-background);
-    border: 2px solid var(--primary-outline);
-    border-radius: 0.5em;
-
-    display: flex;
-    flex-shrink: 0;
-    justify-content: center;
-
-    font-size: 2rem;
-    width: 90px;
-    height: 90px;
-}
-
-.guideInfo {
-    flex: 1;
-    min-width: 0;
-}
-
-.guideInfo h3 {
-    margin: 0 0 0.5rem;
-}
-
-.guideInfo p {
-    line-height: 1.5;
-    margin: 0.5rem 0 0;
-}
-
-/* GUIDE TAGS */
-
-.guideTags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
-
-.guideTags span {
-    background: var(--card-outline);
-    border: 1px solid var(--accent-outline);
-    border-radius: 0.3em;
-
-    color: var(--accent-text);
-    font-size: 0.75rem;
-    padding: 0.2rem 0.5rem;
-}
-
-/* GUIDE CATEGORIES */
-
-.guideCategories a {
-    border-bottom: 1px solid var(--card-outline);
-    color: var(--text-color-white);
-
-    display: block;
-    padding: 0.9rem 0.5rem;
-
-    text-decoration: none;
-    transition: background-color 0.3s ease;
-}
-
-.guideCategories a:hover {
-    background: var(--card-outline);
-    color: var(--accent-text);
+.consoleText p {
+    border-radius: 7px;
+    font-size: 0.8rem;
+    margin-bottom: 0;
+    padding: 0.25em 0.5em;
+    display: inline-block;
 }
 
 
-/* BROWSE GAMES HERO */
+/* BROWSE GAMES PAGE */
 
 .browseHero {
     align-items: center;
     background: var(--container-background);
     border: 2px solid var(--primary-outline);
     border-radius: 0.5em;
-
     display: flex;
     justify-content: space-between;
     gap: 2rem;
-
     margin: 0.5em;
     padding: 1.5rem 2rem;
 }
@@ -713,14 +424,10 @@ body {
     height: auto;
 }
 
-
-/* GAMES LIBRARY */
-
 .browseContainer {
     background: var(--container-background);
     border: 2px solid var(--primary-outline);
     border-radius: 0.5em;
-
     margin: 0.5em;
     padding: 1rem;
 }
@@ -737,16 +444,12 @@ body {
     gap: 0.7rem;
 }
 
-
-/* GAME CARDS */
-
 .browseCard {
     background: var(--page-background);
     border: 2px solid var(--primary-outline);
     border-radius: 0.7em;
     min-width: 0;
     overflow: hidden;
-
     transition: transform 0.3s ease;
 }
 
@@ -769,11 +472,9 @@ body {
     background: var(--card-outline);
     border: 1px solid var(--accent-outline);
     border-radius: 0.4em;
-
     position: absolute;
     top: 0.4rem;
     right: 0.4rem;
-
     padding: 0.2rem 0.5rem;
     font-size: 0.75rem;
     font-weight: bold;
@@ -807,13 +508,11 @@ body {
     background: var(--accent-outline);
     border-radius: 0.4em;
     color: var(--text-color-white);
-
     display: block;
     font-weight: bold;
     padding: 0.5rem;
     text-align: center;
     text-decoration: none;
-
     transition: background-color 0.3s ease;
 }
 
@@ -822,53 +521,630 @@ body {
 }
 
 
-/* RESPONSIVE */
+/* GUIDES & TUTORIALS PAGE */
 
-@media (max-width: 900px) {
-    .browseGrid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+.guideHero {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 0.5em;
+    padding: 2rem;
 }
 
-@media (max-width: 700px) {
-    .browseHero {
+.guideHeroText {
+    flex: 1;
+    min-width: 0;
+}
+
+.guideHeroText p:first-child {
+    color: var(--accent-text);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.guideHeroText h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 0;
+}
+
+.guideHeroText h1 span {
+    color: var(--accent-text);
+}
+
+.guideHeroText h4 {
+    color: var(--primary-outline);
+    margin-bottom: 0.5rem;
+}
+
+.guideHeroText p:last-child {
+    line-height: 1.6;
+}
+
+.guideContainer {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+    gap: 1rem;
+    margin: 0.5em;
+}
+
+.guideList,
+.guideCategories {
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    padding: 1rem;
+}
+
+.guideList h2,
+.guideCategories h2 {
+    border-bottom: 2px solid var(--card-outline);
+    margin: 0 0 1rem;
+    padding-bottom: 0.7rem;
+}
+
+.guideCard {
+    align-items: center;
+    background: var(--page-background);
+    border: 2px solid var(--card-outline);
+    border-radius: 0.5em;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.7rem;
+    padding: 0.7rem;
+    transition: border-color 0.3s ease;
+}
+
+.guideCard:hover {
+    border-color: var(--primary-outline);
+}
+
+.guideIcon {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    font-size: 2rem;
+    width: 90px;
+    height: 90px;
+}
+
+.guideInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.guideInfo h3 {
+    margin: 0 0 0.5rem;
+}
+
+.guideInfo p {
+    line-height: 1.5;
+    margin: 0.5rem 0 0;
+}
+
+.guideTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.guideTags span {
+    background: var(--card-outline);
+    border: 1px solid var(--accent-outline);
+    border-radius: 0.3em;
+    color: var(--accent-text);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+}
+
+.guideCategories a {
+    border-bottom: 1px solid var(--card-outline);
+    color: var(--text-color-white);
+    display: block;
+    padding: 0.9rem 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.guideCategories a:hover {
+    background: var(--card-outline);
+    color: var(--accent-text);
+}
+
+
+/* PATCHES PAGE */
+
+.patchHero {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin: 0.5em;
+    padding: 1.5rem 2rem;
+}
+
+.patchHeroText {
+    flex: 1;
+    min-width: 0;
+}
+
+.patchHeroText > p:first-child {
+    color: var(--accent-text);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.patchHeroText h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 0;
+}
+
+.patchHeroText h1 span {
+    color: var(--accent-text);
+}
+
+.patchHeroText h4 {
+    color: var(--primary-outline);
+    margin-bottom: 0.5rem;
+}
+
+.patchHeroText > p:last-child {
+    line-height: 1.6;
+}
+
+.patchImage {
+    padding: 0;
+    overflow: hidden;
+}
+
+.patchImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.patchHeroImage {
+    flex: 0 1 40%;
+    max-width: 420px;
+    margin-right: 1rem;
+}
+
+.patchHeroImage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.patchHeroImage img:hover {
+    transform: translateY(-5px);
+    filter: drop-shadow(0 0 5px var(--primary-outline));
+}
+
+.patchesContainer {
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    margin: 0.5em;
+    padding: 1rem;
+}
+
+.patchesContainer > h2 {
+    border-bottom: 2px solid var(--card-outline);
+    margin: 0 0 1rem;
+    padding-bottom: 0.7rem;
+}
+
+.patchCard {
+    align-items: center;
+    background: var(--page-background);
+    border: 2px solid var(--card-outline);
+    border-radius: 0.5em;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.7rem;
+    padding: 0.8rem;
+    transition: border-color 0.3s ease;
+}
+
+.patchCard:hover {
+    border-color: var(--primary-outline);
+}
+
+.patchIcon {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    color: var(--accent-text);
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    width: 80px;
+    height: 80px;
+}
+
+.patchInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.patchInfo h3 {
+    margin: 0 0 0.5rem;
+}
+
+.patchInfo p {
+    line-height: 1.5;
+    margin: 0.5rem 0;
+}
+
+.patchTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.patchTags span {
+    background: #d7192d;
+    border-radius: 0.3em;
+    color: var(--text-color-white);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+}
+
+.patchAction {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.patchAction a {
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    color: var(--text-color-white);
+    font-weight: bold;
+    padding: 0.6rem 1rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.patchAction a:hover {
+    background: var(--accent-outline);
+    border-color: var(--accent-outline);
+    color: var(--page-background);
+}
+
+.patchAction small {
+    color: var(--text-color-white);
+}
+
+
+/* ABOUT PAGE */
+
+.aboutHeroContent {
+    min-height: 330px;
+    margin: 0;
+    padding: 2rem 2.5rem;
+    gap: 2rem;
+}
+
+.aboutHeroText {
+    order: 1;
+    max-width: 550px;
+    padding: 1rem;
+}
+
+.aboutHeroText p:first-of-type {
+    color: var(--accent-text);
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 0 1rem;
+}
+
+.aboutHeroText h2 {
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    letter-spacing: -2px;
+    line-height: 1;
+    margin: 0;
+}
+
+.aboutHeroText h4 {
+    color: var(--primary-outline);
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    letter-spacing: 1px;
+    margin: 1rem 0 0.7rem;
+}
+
+.aboutHeroText p:last-of-type {
+    color: var(--text-color-white);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 520px;
+}
+
+.aboutHeroImage {
+    display: block;
+    flex: 0 1 35%;
+    max-width: 350px;
+    margin: 0 1rem;
+}
+
+.aboutHeroImage img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+
+/* CONTACT PAGE */
+
+.contactText {
+    flex: 1;
+    min-width: 0;
+}
+
+.contactText p:first-child {
+    border-bottom: 2px solid var(--card-outline);
+    color: var(--text-color-white);
+    font-weight: 600;
+    font-size: 1.2rem;
+    max-width: 450px;
+    padding-bottom: 0.5rem;
+    position: relative;
+}
+
+.contactText p:first-child::after {
+    background: var(--primary-outline);
+    content: "";
+    height: 2px;
+    left: 0;
+    bottom: -2px;
+    position: absolute;
+    width: 30%;
+}
+
+.contactText h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    letter-spacing: -2px;
+    margin: 0.5rem 0;
+}
+
+.contactText h1 span {
+    color: var(--accent-text);
+}
+
+.contactText p:nth-of-type(2), .contactText p:nth-of-type(3) {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+    line-height: 1.6;
+    margin: 0.3rem 0;
+}
+
+.contactLinks {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.contactLinks a, .email a {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--card-outline);
+    border-radius: 0.6em;
+    color: var(--text-color-white);
+    text-decoration: none;
+    transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.contactLinks a {
+    display: flex;
+    gap: 0.6rem;
+    padding: 0.6rem 1rem;
+    margin-bottom: 10px;
+}
+
+.contactLinks img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.contactLinks a:hover, .email a:hover {
+    background: var(--card-outline);
+    border-color: var(--primary-outline);
+    transform: translateY(-4px);
+}
+
+.contactLinks a:hover img {
+    transform: scale(1.15);
+}
+
+.contactImage {
+    flex: 0 1 45%;
+    max-width: 500px;
+    min-width: 0;
+}
+
+.contactImage img {
+    display: block;
+    height: auto;
+    width: 100%;
+}
+
+.email {
+    margin: 0.5rem 0;
+    max-width: 100%;
+}
+
+.email a {
+    display: inline-flex;
+    gap: 0.8rem;
+    max-width: 100%;
+    padding: 0.7rem 1rem;
+}
+
+.emailIcon {
+    color: var(--accent-text);
+    font-size: 1.8rem;
+}
+
+.emailText {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.emailText small {
+    color: var(--accent-text);
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+
+/* SHARED FOOTER */
+
+.footerContainer {
+    align-items: center;
+    background: var(--container-background);
+    border: 2px solid var(--primary-outline);
+    border-radius: 0.5em;
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+    margin: 7px 0 0;
+    padding: 1em 1.5em;
+}
+
+.footerBrand {
+    align-items: center;
+    display: flex;
+    gap: 0.6em;
+}
+
+.footerBrand img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.footerBrand img, .footerLinks img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footerBrand img:hover {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 0 5px var(--primary-outline));
+}
+
+.footerBrand h4 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+.footerIcon {
+    font-size: 1.8rem;
+}
+
+.miniText {
+    text-align: center;
+}
+
+.miniText p {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.footerLinks {
+    align-items: center;
+    display: flex;
+    gap: 1em;
+}
+
+.footerLinks a {
+    display: flex;
+    align-items: center;
+}
+
+.footerLinks img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.footerLinks img:hover {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 0 4px var(--primary-outline));
+}
+
+
+/* RESPONSIVE - MAX-WIDTH: 1000PX */
+
+@media (max-width: 1000px) {
+    .head {
         flex-direction: column;
-        text-align: center;
     }
 
-    .browseHeroImage {
-        width: 65%;
-    }
-}
-
-@media (max-width: 450px) {
-    .browseGrid {
-        grid-template-columns: 1fr;
+    .headLogo img {
+        width: 150px;
     }
 
-    .browseHeroImage {
+    .headNav {
+        margin: 0.5rem 0;
+    }
+
+    .headSearch {
+        margin: 0.5rem auto;
         width: 80%;
     }
 
-    .browseHero {
-        padding: 1rem;
+    .hero {
+        justify-content: center;
+        margin: 0 20px;
     }
-}
 
+    .heroText {
+        text-align: center;
+    }
 
-/* TABLET */
-@media (max-width: 1000px) {
-    .head { flex-direction: column; }
-    .headLogo img { width: 150px; }
-    .headNav { margin: 0.5rem 0; }
-    .headSearch { margin: 0.5rem auto; width: 80%; }
-    .hero { justify-content: center; margin: 0 20px; }
-    .heroText { text-align: center; }
-    .heroText p:first-of-type { margin-top: 20px; }
-    .heroText button { margin: 1em auto; }
-    .heroImage { display: none; }
-    .aboutHeroImage { display: block; }
-    .gameSlot, .consoleBorder { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .heroText p:first-of-type {
+        margin-top: 20px;
+    }
+
+    .heroText button {
+        margin: 1em auto;
+    }
+
+    .heroImage {
+        display: none;
+    }
+
+    .gameSlot, .consoleBorder {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .guideContainer {
         grid-template-columns: 1fr;
     }
@@ -877,16 +1153,79 @@ body {
         width: 180px;
         min-height: 150px;
     }
+
+    .aboutHeroImage {
+        display: block;
+    }
 }
 
-/* MOBILE */
+
+/* RESPONSIVE - MAX-WIDTH: 900PX */
+
+@media (max-width: 900px) {
+    .browseGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* RESPONSIVE - MAX-WIDTH: 700PX */
+
 @media (max-width: 700px) {
-    .container { margin: 2rem auto; width: 95%; }
-    .quickLinksContainer { height: auto; }
-    .patchHero { flex-direction: column-reverse; text-align: center; }
-    .patchHeroImage { width: 60%; }
-    .patchCard { flex-wrap: wrap; }
-    .patchAction { margin-left: auto; }
+    .container {
+        margin: 2rem auto;
+        width: 95%;
+    }
+
+    .quickLinksContainer {
+        height: auto;
+    }
+
+    .browseHero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .browseHeroImage {
+        width: 65%;
+    }
+
+    .guideHero {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem 1rem;
+    }
+
+    .guideHeroIcon {
+        width: 130px;
+        min-height: 120px;
+    }
+
+    .guideHeroText h1 {
+        font-size: clamp(1.8rem, 7vw, 2.5rem);
+    }
+
+    .guideCard {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .patchHero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .patchHeroImage {
+        width: 60%;
+    }
+
+    .patchCard {
+        flex-wrap: wrap;
+    }
+
+    .patchAction {
+        margin-left: auto;
+    }
 
     .aboutHeroContent {
         flex-direction: column;
@@ -915,45 +1254,98 @@ body {
     .aboutHeroText p:last-of-type {
         font-size: 0.9rem;
     }
-
-    .guideHero {
-        flex-direction: column;
-        text-align: center;
-        padding: 1.5rem 1rem;
-    }
-
-    .guideHeroIcon {
-        width: 130px;
-        min-height: 120px;
-    }
-
-    .guideHeroText h1 {
-        font-size: clamp(1.8rem, 7vw, 2.5rem);
-    }
-
-    .guideCard {
-        align-items: flex-start;
-        flex-wrap: wrap;
-    }
-
 }
 
+
+/* RESPONSIVE - MAX-WIDTH: 550PX */
+
 @media (max-width: 550px) {
-    .headLogo img { width: 200px; }
-    .headNav { gap: 0.1rem; margin: 0.2rem; }
-    .headNav a { font-size: 0.85rem; padding: 0.4rem; }
-    .headSearch { display: none; }
-    .container { min-width: 0; }
-    .hero { margin: 0 10px; }
-    .heroText h2 { font-size: clamp(28px, 9vw, 40px); }
-    .gameSlot, .consoleBorder { grid-template-columns: 1fr; }
-    .featureGamesTitle h2 { font-size: 1.2rem; }
-    .featureGamesTitle a { font-size: 0.85rem; }
-    .consolePic { padding: 0.8em; }
-    .consolePic img { flex-basis: 25%; width: 25%; }
-    .patchHero { padding: 1rem; }
-    .patchHeroImage { width: 75%; }
-    .patchCard { align-items: flex-start; }
-    .patchIcon { width: 60px; height: 60px; }
-    .patchAction { width: 100%; }
+    .container {
+        min-width: 0;
+    }
+
+    .headLogo img {
+        width: 200px;
+    }
+
+    .headNav {
+        gap: 0.1rem;
+        margin: 0.2rem;
+    }
+
+    .headNav a {
+        font-size: 0.85rem;
+        padding: 0.4rem;
+    }
+
+    .headSearch {
+        display: none;
+    }
+
+    .hero {
+        margin: 0 10px;
+    }
+
+    .heroText h2 {
+        font-size: clamp(28px, 9vw, 40px);
+    }
+
+    .gameSlot, .consoleBorder {
+        grid-template-columns: 1fr;
+    }
+
+    .featureGamesTitle h2 {
+        font-size: 1.2rem;
+    }
+
+    .featureGamesTitle a {
+        font-size: 0.85rem;
+    }
+
+    .consolePic {
+        padding: 0.8em;
+    }
+
+    .consolePic img {
+        flex-basis: 25%;
+        width: 25%;
+    }
+
+    .patchHero {
+        padding: 1rem;
+    }
+
+    .patchHeroImage {
+        width: 75%;
+    }
+
+    .patchCard {
+        align-items: flex-start;
+    }
+
+    .patchIcon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .patchAction {
+        width: 100%;
+    }
+}
+
+
+/* RESPONSIVE - MAX-WIDTH: 450PX */
+
+@media (max-width: 450px) {
+    .browseGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .browseHeroImage {
+        width: 80%;
+    }
+
+    .browseHero {
+        padding: 1rem;
+    }
 }
